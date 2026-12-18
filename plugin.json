@@ -1,0 +1,8 @@
+{
+ "name": "News Feed",
+ "about": "The newest headlines of any site with a feed",
+ "icon": "news",
+ "color": 0,
+ "packages": "rss-parser@3.13.0",
+ "main": "index.js"
+}
